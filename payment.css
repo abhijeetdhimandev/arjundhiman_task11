@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+
+body{
+    margin:0;
+    min-height:100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body::before{
+
+    content:"";
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background-color: white;
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    filter:blur(3px);
+    z-index:-1;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+header h3{
+    color: gray;
+    margin: 30px;
+}
+
+.right-card{
+    padding: 30px;
+}
+
+#email{
+    width: 390px;
+    height: 45px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background-color: rgb(243, 238, 238);
+    padding-left: 20px;
+}
+
+.email{
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+.card{
+    border: 1px solid gray;
+    width: 100px;
+    border-radius: 10px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.crypto{
+    border: 1px solid gray;
+    width: 100px;
+    height: 90px;
+    border-radius: 10px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.crypto p{
+         padding-top: 10px;
+}
+
+
+.bank{
+    border: 1px solid gray;
+    width: 100px;
+    height: 90px;
+    border-radius: 10px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.bank p{
+       padding-top: 10px;
+}
+
+
+.dots{
+    border: 1px solid gray;
+    width: 60px;
+    height: 90px;
+    border-radius: 10px;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.payment{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+#Card-Number{
+    width: 390px;
+    height: 45px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background-color: rgb(243, 238, 238);
+    padding-left: 20px;
+}
+
+.card-number{
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.top-input{
+    display: flex;
+    gap: 90px;
+}
+
+.expiry input{
+    margin-top: 10px;
+    width: 160px;
+    height: 45px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: center;
+}
+
+.cvc input{
+    margin-top: 10px;
+    width: 160px;
+    height: 45px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-input{
+    display: flex;
+    gap: 90px;
+    margin-top: 40px;
+}
+
+
+.country input{
+    margin-top: 10px;
+    width: 160px;
+    height: 45px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zip input{
+    margin-top: 10px;
+    width: 160px;
+    height: 45px;
+    border-radius: 4px;
+    border: 1px solid gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.right-pay-card{
+   border: 1px solid gray;
+   border-radius: 10px;
+   padding: 20px 20px 20px 20px;
+   margin-top: 20px;
+}
+
+
+
+#coupan{
+  height: 40px;
+  width: 150px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  padding-left: 10px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+button{
+    height: 40px;
+    width: 100px;
+    border-radius: 4px;
+    border: none;
+    background: rgb(59, 59, 124);
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+
+.left-card{
+    margin-top: 200px;
+}
+
+.summary{
+    width: 280px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+    height: 350px;
+}
+
+.order-coupan-code{
+    margin-top: 25px;
+}
+
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin: 14px 0; */
+    font-size: 13px;
+    color: #999;
+    margin-top: 40px;
+}
+
+
+.row span:last-child{
+    color: #888;
+}
+
+
+.total{
+    /* margin-top: 150px; */
+    font-size: 16px;
+    font-weight: bold;
+    color: #222;
+}
+
+
+.total span:last-child{
+    color: #222;
+}
+
+
+.pay-btn{
+    width: 315px;
+    height: 55px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 15px;
+    background: #ff9d32;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.payment-2{
+    width: 280px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+
+
+.payment-2 img{
+    width: 80px;
+    height: 50px;
+    object-fit: contain;
+    padding-left: 20px;
+}
+
+
+main{
+    display: flex;
+    justify-content: space-evenly;
+}

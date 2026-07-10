@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <header>
+        <h3>
+            Checkout
+        </h3>
+    </header>
+
+    <main>
+        <div class="right-card">
+            <h1>Contact Details</h1>
+            <div class="email">
+                <label for="email">Email ID</label><br>
+                <input type="email" id="email" placeholder="John Dos@email.com">
+            </div>
+       
+
+        <h1>Payment</h1>
+
+        <div class="right-pay-card">
+              <div class="payment">
+             <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL6EcB8JfQ2VxpwGE2dmA43y9tqJ7vejYeGakUVvxwiQ&s=10" alt="BankCard" width="70px">
+            <p>Card</p>
+        </div>
+
+         <div class="crypto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfnDykAkrXinn8eFdefDq544Hh5xy2jiP7GBTUkiIlHA&s=10" alt="Crypto" width="60px">
+            <p>Crypto</p>
+        </div>
+
+         <div class="bank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDMc5XmOMo6M31CXHQ7tRlGuZiXn9LdbMH-9I2TBLA_g&s=10" alt="Bank" width="50px">
+            <p>Bank</p>
+        </div>
+        
+         <div class="dots">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ4ViCqsax3MlfotaD_ykHzf7596GjqKiAnwdjW5WVsw&s=10" alt="3 Dots" width="50px" height="50px">
+        </div>
+
+        </div>
+
+        <div class="card-number">
+            <label for="Card-Number">Card Number</label><br>
+            <input type="tel" name="Card-Number" id="Card-Number" placeholder="John Doe">
+        </div>
+
+      
+        <div class="top-input">
+            <div class="expiry">
+                  <label for="Expiry">Expiry</label><br>
+                  <input type="date" id="Expiry" placeholder="MM/YY">
+            </div>
+          
+            <div class="cvc">
+                 <label for="CVC">CVC</label><br>
+                 <input type="text" name="CVC" id="CVC" placeholder="***">
+            </div>
+            
+        </div>
+
+        <div class="bottom-input">
+
+            <div class="country">
+                <label for="Country">Country</label>
+                <input type="text" id="Country" placeholder="India">
+            </div>
+            
+            <div class="zip"> 
+                   <label for="Zip">Zip</label>
+                   <input type="text" name="Zip" id="Zip" placeholder="XXXXX">
+            </div>
+           
+        </div>
+
+        </div>
+        </div>
+
+        
+
+        <div class="left-card">
+        <div class="summary">
+        <div class="order-coupan-code">
+          <h3>Order Summary</h3>
+            <input type="text" id="coupan" placeholder="COUPON CODE">
+            <label for="coupan"></label>
+            <button>Apply Caupon</button>
+        </div>
+           
+    <div class="row">
+        <span>Sub Total</span>
+        <span>₹4,700</span>
+    </div>
+
+    <div class="row">
+        <span>Taxes (if applicable)</span>
+        <span>₹299</span>
+    </div>
+
+    <div class="row">
+        <span>Discount</span>
+        <span>₹0</span>
+    </div>
+
+    <div class="row total">
+        <span>Total</span>
+        <span>₹4,999</span>
+    </div>
+
+</div>
+
+<button class="pay-btn" >
+    Pay Now ₹4,999
+</button>
+
+            <div class="payment-2">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShvc6v4WPEqLBiwh06NMbqbwUTqdZH9DuS0tr-ojKu8nUtIdIcNmDvP_4&s" alt="secure">
+                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAApVBMVEX///8HJlQAI1Izlf/N0dgAIVEAG08AH1AAEEsAHVDV2uGNl6oAGE4AAET6+/wAE0whOGQAAEEAAEjr7vHz9fcADUvk5+y1vMh3gpnAxtARJlars8Epkv/o8v/R5v+Vnq9QYH+FjqIrP2eeqLhqdo4VL1snMVxGVneOwf/e7P652P9Upf9stP8djf+dyv/L4f8/n/9daINdrv9/uv87TXFHS22r0/8nt7ucAAAGMElEQVR4nO2YWXOjOBSFkQwSAgG2WQwmicFAk63TJk3m//+0OZJw0stU8tIVT1Xre0gFtHB079GVEsexWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8Vi+euJ40sr+J3r27tLS/iN+4fH7NIafuHu++rr06VF/Ex8/7BaXX27tIyfuH68ulqtTteX1vED8f0JklarR/VQBGeKSzrs5lFLWq20pcZhvTBP3aVkxU+nRdPpBo/phi54XOT9hVQ9XYHbZ9j8WVlqFxHib0DkU0LY7jKiHq5WzzfxCaK+q8dSkjxMi6IIwoESEV5E091p9XSdfkP2ru7xmL54JAlMU8mIOJhfs/fTGGfZrwfUDyPi9MfRPz/9N/fPd0FTPcFWX1X2XEa8OTWjIcqr1Px1P45lFddhGAZOfAhf6ZSUuAqncZxCsxS3DdudGtGkGX49OG7ZzM0hXT7nhnhq0wJNXVzpn/q9fvEWqaw7eoXafyf1WEeElaalWFPviMncRiRM+MNuzpPBddIokQtRiRmDniRSMCmPagFOu5HbtuSJP8fVBj26QbX6k1HVrTEVy/suklHvdFsZjTpucb9NttWrqGDM/f5aZc8UBEHyOo7jLHVnRiKI33mScskEHwgRU+Z0GyEEwyYgJMI0Vc6okFLAf3vEKhs5IQO6J63T+oTMWAHzsHda/encowyNeEFEp9Ny1GrbnGxfA5V1e0bYQVlqpc6YbPAIbybwkjC6nWInWAsi59ptYXsiw9ipS9CWkOiPqRMwTpKpclulEQYMVDd/aKZjnTWCkHys3Q6TMhWRLifca6uqx8amJHBSj9IvKusup3I8u7KaIzTvg9vzGVMlmNzjXAiPSgIJcZOQRG/BbovVnSNcTJz6bexkkJzrstEmRPboxVBHwlRdzYIjhRXUpzqOiBSOKyg1OT7iRZM58czJHi+KmXvzsruycJBKw1w8Q9SjGn5AxGWe55ia9y7eVILwWac92BBvXSw5nxO6hSanzomcjFtyLQoVhfVmzTXmmPUAl1Alakq0H0AviUQ+44kRjiWVCdnWZuadChNIypvTYqlsEmRf1l3XQ8tYKBdguCmg1YawZhk5ME+qWdJG0MFEL/TJNnRSrH1Y1oyhidFQIX1NFiSEStPUMJLszCB0qX3i90sGfEE0SXevLKXOmOKIAKs5MxheIhTF2qPr4PxVaUppvefMSAnWlI/aqWrR8H0QEe/FBCqbsTDXRJGpwHQwwrKxsS1yNUzJCdPBU3E0y42MJjq4t9D0oCxVU9hcf6QUhCmbR4SbjyAGVGi97ZbKxQE1R7J0ct01FQhtuH39cJCftxZWSGEddVaYJNUbJFaHUI0fJU3cxaulNKKwVJw0q++LW/1Qa2g5EYgBcraIOkhCVVXNSp/645Khjp8dVHIisfmw4TbLcVlvyRKAGoFqMhVLIypF2chbna0v2Gdc+8s5t2hYqyy1+mdJWm4s0nl6SoiiBDOlXU51VS2wG72+yBSxiqyn9lMaJtjTmfoIleYUiXu1D1GvsxoWwLZVLziWFRcTwuGb2LyoiiWnc70P9kYTfHx/tVxbCkYoNdndIa8wU6EqyrovR449kXfYCapmjNPUNA3CFayV9r4fKWXK3zsUvWY5N144gjBMZUM8E5cwh8qx7GdMcTYRoofmc/JUdBdLBd+vlmtLnVM2m2Z3wJqxvBIRotKPGhTFCKUGdRDfYqjpUqCKHXJ8WqpzRG9+lf6lMKOWePMs0Y2q6q5k7rGzuMxp4xFZGulKqHg786aEKzw2Z+pPhlsV8dL38uWugkLOI7gj7TljYh26W+w4OEuPEupHoutTeEQzG+Yu1emXfL/U10NOktY9Qv1+XFy2m9GXNm6Z8Lx76zW9XTDcM0F8c3PzTQUqDvC4pDdWTYX+pet2OBEqt0J+AvcNk4Ciqrs6SN8GLRcTFAQsqth1tft6VUnN01svHEr8XJA/gQzu2Hx0ccoaHOafeLdFFeTHjzrhbhC1H3X6g7TqVv1Bn92eijH9oNMfBNcqKtz3+xTH14Pzcwi4x1/ed3DW5zw/fJIeTVHv6ur9f3alNfi//ZfHYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaL5W/nX2h0fDKCM7QaAAAAAElFTkSuQmCC" alt="razorpay">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqXElrxhugRQ_fchCH8ZugWyjcQBTXX3KYz0fiTkiOdTTJhfrTy-9mJWA&s" alt="secure2">
+                 </div>
+            </div>
+        </div>
+            
+    </main>
+    
+</body>
+</html>

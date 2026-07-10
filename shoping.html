@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="shoping.css">
+</head>
+<body>
+
+    
+    <header>
+        <section class="header-section">
+            <div>
+                <h1><span>Thala</span>7</h1>
+            </div>
+
+            <div class="header-a">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Brands</a>
+                <a href="#">More</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="end-section">
+
+                 <div class="search-box">
+                <img src="https://cdn-icons-png.flaticon.com/512/149/149852.png" alt="search">
+                <input type="text" placeholder="Search...">
+            </div>
+
+            <div>
+                <a href="#" class="cart">
+                <img src="https://cdn-icons-png.flaticon.com/512/833/833314.png" 
+                alt="cart">
+                </a>
+            </div>
+
+            <div>
+                <a href="#" class="profile">
+                <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+                alt="profile">
+                </a>
+            </div>
+
+            </div>
+
+        </section>
+    </header>
+
+    <main>
+
+             <h1>
+                Shopping Cart
+            </h1>
+
+        <div class="dono-card">
+                   <div class="left-card">
+             
+
+            <div class="table">
+                <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Seven By M.S.Dhoni</td>
+                    <td>- 1 +</td>
+                    <td>₹4,999</td>
+                    <td>
+                       <img src="https://cdn-icons-png.flaticon.com/128/9312/9312232.png" alt="remove" width="20">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Seven By M.S.Dhoni</td>
+                    <td>- 1 +</td>
+                    <td>₹4,999</td>
+                    <td>
+                       <img src="https://cdn-icons-png.flaticon.com/128/9312/9312232.png" alt="remove" width="20">
+                    </td>
+                </tr>
+
+                   <tr>
+                    <td>Seven By M.S.Dhoni</td>
+                    <td>- 1 +</td>
+                    <td>₹4,999</td>
+                    <td>
+                       <img src="https://cdn-icons-png.flaticon.com/128/9312/9312232.png" alt="remove" width="20">
+                    </td>
+                </tr>
+
+                   <tr>
+                    <td>Seven By M.S.Dhoni</td>
+                    <td>- 1 +</td>
+                    <td>₹4,999</td>
+                    <td>
+                       <img src="https://cdn-icons-png.flaticon.com/128/9312/9312232.png" alt="remove" width="20">
+                    </td>
+                </tr>
+            </table>
+            </div>
+        </div>
+          
+
+            <div class="right-card">
+                  <div class="summary">
+
+            <h3>Entrr Caupon Code</h3>
+            <input type="text" id="coupan" placeholder="COUPON CODE">
+            <label for="coupan"></label>
+            <button>Apply Caupon</button>
+          
+           
+
+    <div class="row">
+        <span>Sub Total</span>
+        <span>₹4,700</span>
+    </div>
+
+    <div class="row">
+        <span>Taxes (if applicable)</span>
+        <span>₹299</span>
+    </div>
+
+    <div class="row">
+        <span>Discount</span>
+        <span>₹0</span>
+    </div>
+
+    <div class="row total">
+        <span>Total</span>
+        <span>₹4,999</span>
+    </div>
+
+</div>
+
+<a href="payment.html" target="_blank">
+    <button class="pay-btn" >
+    Pay Now ₹4,999
+</button>
+</a>
+
+
+<div class="payment">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShvc6v4WPEqLBiwh06NMbqbwUTqdZH9DuS0tr-ojKu8nUtIdIcNmDvP_4&s" alt="secure">
+    <img src="data:image/png;base64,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" alt="razorpay">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqXElrxhugRQ_fchCH8ZugWyjcQBTXX3KYz0fiTkiOdTTJhfrTy-9mJWA&s" alt="secure2">
+</div>
+            </div>
+        </div>
+
+        <div class="back">
+            <a href="product.html">
+                 <h4>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf32wPnTYqKHR084tHaqKAsypgTq8i3DzbL7iwEpOvmTVu7dfaqTicfR0&s" alt="">
+            Continue Shopping
+        </h4>
+            </a>
+            
+        </div>
+
+       
+    </main>
+    
+</body>
+</html>
